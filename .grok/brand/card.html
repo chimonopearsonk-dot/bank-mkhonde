@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Umoja</title>
+  <style>
+    @font-face {
+      font-family: "Card Serif";
+      src: url("Fraunces.ttf") format("truetype");
+      font-weight: 600;
+      font-style: normal;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      width: 1200px;
+      height: 630px;
+      overflow: hidden;
+      background: #F3EFE6;
+    }
+    .stage {
+      position: relative;
+      width: 1200px;
+      height: 630px;
+      background: #F3EFE6;
+    }
+    svg.field {
+      position: absolute;
+      inset: 0;
+      width: 1200px;
+      height: 630px;
+      display: block;
+    }
+    .lockup {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 168px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .mark {
+      width: 168px;
+      height: 96px;
+      display: block;
+    }
+    h1 {
+      margin: 14px 0 0;
+      padding: 0 0 18px 0.02em;
+      font-family: "Card Serif", "Liberation Serif", Georgia, serif;
+      font-weight: 600;
+      font-size: 240px;
+      line-height: 0.86;
+      letter-spacing: 0.02em;
+      color: #1C1915;
+    }
+    .rule {
+      width: 84px;
+      height: 5px;
+      margin-top: 22px;
+      background: #C4622D;
+      border-radius: 3px;
+    }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <svg class="field" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect width="1200" height="630" fill="#F3EFE6"/>
+      <circle cx="0" cy="0" r="336" fill="#1B4D3E"/>
+      <circle cx="0" cy="0" r="292" fill="none" stroke="#F3EFE6" stroke-width="3" opacity="0.28"/>
+      <circle cx="1200" cy="630" r="268" fill="#C4622D"/>
+      <circle cx="1200" cy="630" r="228" fill="none" stroke="#1C1915" stroke-width="2.5" opacity="0.18"/>
+    </svg>
+    <div class="lockup">
+      <svg class="mark" viewBox="0 0 168 96" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="66" cy="48" r="30" fill="none" stroke="#1B4D3E" stroke-width="7"/>
+        <circle cx="102" cy="48" r="30" fill="none" stroke="#1B4D3E" stroke-width="7"/>
+        <circle cx="84" cy="48" r="7.5" fill="#C4622D"/>
+      </svg>
+      <h1>Umoja</h1>
+      <div class="rule"></div>
+    </div>
+  </div>
+</body>
+</html>

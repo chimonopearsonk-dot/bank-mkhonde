@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Bank Mkhonde",
+      "hasCanvas": false,
+      "bodyTextLen": 728,
+      "bodyTextHash": "9cb69bf9c6ad89d0a31c18bbbb22d6e4dd2e4b4756544ccbbc797204b5132514",
+      "bodyTextPrefix": "Bank Mkhonde Circle Sitting Credit People Payout Terms A circle ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Bank Mkhonde",
+      "hasCanvas": false,
+      "bodyTextLen": 671,
+      "bodyTextHash": "cc0cbdd20e42cdccc259fa96839c4e2c5c21e077818e9363b72d5d9b3fe0e977",
+      "bodyTextPrefix": "Bank Mkhonde Bank Mkhonde 5 of 6 sittings Closes 4 Jan 2027 Jose",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
